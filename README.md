@@ -9,8 +9,6 @@
 <div align="center">
 
 </div>
- Hey 👋, I'm Bruno!
-
 💻 **𝐉𝐚𝐯𝐚 𝐁𝐚𝐜𝐤𝐞𝐧𝐝 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫**
 ☕ Working with **𝐉𝐚𝐯𝐚** and **𝐒𝐩𝐫𝐢𝐧𝐠 𝐁𝐨𝐨𝐭**
 🌱 Currently learning and building backend applications.
