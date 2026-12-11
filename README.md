@@ -1,16 +1,18 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**brunpsa/brunpsa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey 👋, I'm Bruno
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+- 🎓 Studying **Systems Analysis and Development**
+- 📱 **Android Developer**
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/SEU-USUARIO/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+</div>
